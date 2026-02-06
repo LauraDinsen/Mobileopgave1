@@ -1,0 +1,45 @@
+nav{background-color: rgb(221, 218, 157);}
+img
+{
+    max-width: 100%;
+    height: auto;
+}
+ body
+ 
+ 
+ {background-color: rgb(132, 204, 209);}
+
+@font-face {
+    font-family: oswald;
+    src: url(../Fonts/Oswald-VariableFont_wght.woff);
+}
+
+
+
+
+h2{font-family: oswald;}
+
+@font-face {
+    font-family: saria;
+    src: url(../Fonts/Saira-VariableFont_wdth\,wght.woff);
+}
+h1 {font-family: saria;}
+
+nav ul{list-style: none;}
+
+section {
+    border: 1px solid black;
+}
+section{margin: 0.4rem;}
+
+
+.cta-button {color: rgb(0, 0, 0);
+background-color: rgb(195, 176, 112);
+padding-bottom: 10px;
+padding-top: 10px;
+
+border-radius: 5px;
+
+border: black 5px double;
+
+}
